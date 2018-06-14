@@ -11,3 +11,8 @@ To get the best results would recommend following the list of acceptable inputs 
 - NO numbers 
 - NO special characters
 - NO uppercase  
+
+### Example 
+![Empty textbox](https://www.dropbox.com/s/rctmhtegs2b18qm/Screen%20Shot%202018-06-13%20at%209.00.46%20PM.png?dl=0)
+The starting window for the KWIC program
+
