@@ -7,7 +7,7 @@ The KeyWord In Context program will take a list of words using characters from a
 ##  RECOMMENDED INPUT
 
 To get the best results would recommend following the list of acceptable inputs below. 
-Lowercase alphabet characters (a-z) 
+- Lowercase alphabet characters (a-z) 
 - NO numbers 
 - NO special characters
 - NO uppercase  
