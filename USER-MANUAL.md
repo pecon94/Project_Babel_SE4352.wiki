@@ -18,7 +18,7 @@ To get the best results would recommend following the list of acceptable inputs 
 ![Example Lines and storage](https://image.ibb.co/cxzJn8/implementation2.png)
 - Program shifts each line till it has shifted every word
 ![Circular Shifts](https://image.ibb.co/efO00T/implementation3.png)
-- Program alphabetizes the list of shifted lined
+- Program alphabetizes the list of shifted lines
 ![Alphabetized](https://image.ibb.co/k7xSfT/implementation4.png)
 - Full view of the program in action
 ![Full View](https://image.ibb.co/gmLSEo/Screen_Shot_2018_06_25_at_3_15_59_PM.png)
