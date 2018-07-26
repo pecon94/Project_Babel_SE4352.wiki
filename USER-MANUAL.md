@@ -43,4 +43,4 @@ The search term is cleaned out to let the user enter a new search term easily an
 
 ![Database Side](https://image.ibb.co/gL90ET/Screen_Shot_2018_07_26_at_11_06_34_AM.png)
 
-Acts as the database for the search function to refer to, the user can add to the database but the site url currently requires http as the start of the address.
+Acts as the database for the search function to refer to, the user can add to the database but the site url currently requires http as the start of the address. The database stores key words for each url and circularly shifts the key words and alphabetizes them 
