@@ -22,3 +22,9 @@ To get the best results would recommend following the list of acceptable inputs 
 ![Alphabetized](https://image.ibb.co/k7xSfT/implementation4.png)
 - Full view of the program in action
 ![Full View](https://image.ibb.co/gmLSEo/Screen_Shot_2018_06_25_at_3_15_59_PM.png)
+
+# USER MANUAL FOR CYBERMINER SEARCH ENGINE
+
+## INTRODUCTION
+
+Cyberminer Search Engine program will allow a user to search or add to a stored list of url's and description words. The description words are circularly shifted like in the KWIC system of phase 1
