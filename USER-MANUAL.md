@@ -31,8 +31,16 @@ Cyberminer Search Engine program will allow a user to search or add to a stored 
 
 ![Full View](https://image.ibb.co/j1ed18/Screen_Shot_2018_07_26_at_11_05_42_AM.png)
 
+The Cyberminer site has 2 sides to it, a database side and a search side. Allowing the user to search though the database manually or type out a key word or url to get a more limited list of related results.
+
 ![Search Side](https://image.ibb.co/iU0U8o/Screen_Shot_2018_07_26_at_11_06_02_AM.png)
+
+User just needs to type a word or words into the search bar for the system to search through the database, finding results that match.
 
 ![Search Result](https://image.ibb.co/jmz0ET/Screen_Shot_2018_07_26_at_11_06_13_AM.png)
 
+The search term is cleaned out to let the user enter a new search term easily and the results are listed below based on the last search. 
+
 ![Database Side](https://image.ibb.co/gL90ET/Screen_Shot_2018_07_26_at_11_06_34_AM.png)
+
+Acts as the database for the search function to refer to, the user can add to the database but the site url currently is limited to .com websites.
